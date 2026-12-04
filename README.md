@@ -1,92 +1,156 @@
-# 👋 Hi, I’m Zubaer
+# Zubaer Ahmed
 
-> “Turning complex problems into elegant solutions, one line of code at a time.”  
+### ECE Undergraduate @ RUET | Web Development & Hardware Enthusiast
 
-I am a passionate **software developer** with a strong foundation in **C programming**, **frontend development using Tailwind CSS**, and a growing understanding of **Search Engine Optimization (SEO)**. My goal is to write **clean, maintainable, and efficient code**, while creating **user-friendly and optimized web experiences**.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Web+Applications;Exploring+Electronics+%26+Hardware;Learning+AI+%26+Machine+Learning;Turning+Ideas+Into+Projects](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=18\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Building+Web+Applications;Exploring+Electronics+%26+Hardware;Learning+AI+%26+Machine+Learning;Turning+Ideas+Into+Projects)" />
+\</p>
 
----
-
-## 🛠 Technologies & Skills
-
-### Programming Languages
-- ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) **C** – System programming, algorithms, data structures, and problem-solving  
-- ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) **JavaScript** – Frontend scripting, DOM manipulation  
-- ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) **HTML5 & CSS3** – Semantic markup and responsive design  
-- ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white) **Tailwind CSS** – Modern UI, rapid styling, and mobile-first responsive design  
-- ![SEO](https://img.shields.io/badge/SEO-BAD?style=for-the-badge&logo=google&logoColor=white) **Basic SEO** – Keyword optimization, meta tags, headings, and performance improvements  
-
-### Tools & Platforms
-- **Git & GitHub** – Version control, collaboration, and code management  
-- **VS Code / Code::Blocks** – Development environments for web and C programming  
-- **Figma / Design Tools** – Wireframing, UI prototyping  
-- **Basic SEO Tools** – Google Analytics, Lighthouse, meta optimization  
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Focus-Web%20%26%20Hardware-0E7490?style=flat-square](https://img.shields.io/badge/Focus-Web%20%26%20Hardware-0E7490?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/University-RUET-164E63?style=flat-square](https://img.shields.io/badge/University-RUET-164E63?style=flat-square)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Location-Bangladesh-164E63?style=flat-square](https://img.shields.io/badge/Location-Bangladesh-164E63?style=flat-square)"/>
+\</p>
 
 ---
 
-## 💼 Projects
+## About Me
 
-### 1️⃣ Portfolio Website
-- **Tech Stack:** HTML, Tailwind CSS, JavaScript  
-- **Description:** A fully responsive portfolio website to showcase my skills, projects, and achievements.  
-- **Highlights:** Mobile-friendly, smooth UI interactions, clean semantic code, SEO optimized for better visibility.  
-- **Link:** [Live Demo](#)  
+I'm **Zubaer Ahmed**, an Electrical and Computer Engineering undergraduate at **Rajshahi University of Engineering & Technology (RUET)**.
 
-### 2️⃣ C Algorithms Library
-- **Tech Stack:** C  
-- **Description:** A comprehensive library of commonly used algorithms and data structures implemented in C.  
-- **Highlights:** Well-documented code, modular structure, optimized for performance.  
-- **Link:** [GitHub Repo](#)  
+I'm interested in building things that connect software with the physical world. My current journey involves exploring web development, digital electronics, hardware-based projects, and the fundamentals of intelligent systems.
 
-### 3️⃣ SEO Demo Page
-- **Tech Stack:** HTML, Tailwind CSS  
-- **Description:** Demonstrates basic SEO techniques including meta tags, headings, keyword placement, and page performance optimization.  
-- **Highlights:** Optimized for search engines and responsive design.  
-- **Link:** [Live Demo](#)  
+I enjoy learning by building, experimenting with ideas, and understanding how things work behind the scenes.
 
-### 4️⃣ Coming Soon: Full-Stack Project
-- **Tech Stack:** C, Tailwind, JavaScript  
-- **Description:** A project integrating backend logic with C and frontend interfaces using Tailwind CSS.  
-- **Highlights:** Focus on clean architecture, modular coding, and SEO-friendly web content.  
+- 🎓 ECE Undergraduate — RUET
+- 💻 Exploring Web Development
+- ⚡ Interested in Digital Electronics & Hardware
+- 🔌 Exploring Embedded Systems and IoT
+- 🤖 Learning AI & Machine Learning
+- 🔬 Interested in Engineering Research and Innovation
 
 ---
 
-## 🎯 Goals & Learning Path
+## What I'm Exploring
 
-1. Master **C programming** with advanced data structures and algorithms.  
-2. Create **scalable frontend applications** using Tailwind CSS and modern JS frameworks.  
-3. Expand knowledge in **SEO** to make web apps more discoverable.  
-4. Contribute to **open-source projects** and collaborate with global developers.  
+\<table> \<tr> \<td width="50%" valign="top">
 
----
+### 💻 Software & Web
 
-## 📊 GitHub Stats
+- HTML, CSS & JavaScript
+- Web Application Development
+- Node.js & Express.js
+- REST API Fundamentals
+- MongoDB
+- SQL & Database Management
+- Git & GitHub
 
-![Zubaer’s GitHub stats](https://github-readme-stats.vercel.app/api?username=zubaer-30&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=zubaer-30&layout=compact&theme=radical)  
+\</td> \<td width="50%" valign="top">
 
----
+### ⚡ Hardware & Engineering
 
-## 📌 About Me
+- Digital Logic Design
+- Combinational & Sequential Circuits
+- Registers & Counters
+- ALU Design
+- Logisim & Proteus
+- Microcontroller Fundamentals
+- ESP32 & Embedded Systems Exploration
 
-- Self-motivated and constantly exploring new technologies  
-- Strong foundation in **problem-solving and algorithms**  
-- Focused on writing **clean, maintainable, and optimized code**  
-- Combining **frontend design** with **SEO best practices** for impactful web applications  
-
----
-
-## 🔗 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zubaer-30)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zubaer)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF6F61?style=for-the-badge&logo=web&logoColor=white)](#)  
+\</td> \</tr> \</table>
 
 ---
 
-## 💡 Fun Fact
+## Tech Stack & Tools
 
-> I enjoy **breaking down complex problems** into **simple, elegant solutions**—whether in C, web design, or SEO optimization.  
+### Programming
+
+\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,html,css](https://skillicons.dev/icons?i=c,cpp,python,js,html,css)" /> \</p>
+
+### Web Development & Database
+
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,vscode)" /> \</p>
+
+### Engineering & Simulation
+
+\<p> \<img src="[https://img.shields.io/badge/Logisim-Digital%20Logic-blue?style=for-the-badge](https://img.shields.io/badge/Logisim-Digital%20Logic-blue?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Proteus-Circuit%20Simulation-164E63?style=for-the-badge](https://img.shields.io/badge/Proteus-Circuit%20Simulation-164E63?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Raylib-C%2B%2B%20Game%20Development-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Raylib-C%2B%2B%20Game%20Development-8A2BE2?style=for-the-badge)"/> \</p>
 
 ---
 
-### 🔥 Let’s build something amazing together!
+## Featured Projects
+
+### 🩸 BloodLink — Blood Donation Platform
+
+A web-based project focused on connecting blood donors with people in need.
+
+**Exploring:** Web Development · Backend · Database · Team Collaboration
+
+### 👾 Space Invaders — 2D Game
+
+A C++ and Raylib-based game developed as a Data Structures and Algorithms project.
+
+**Exploring:** C++ · OOP · Data Structures · Game Development
+
+### ⚡ 4-Bit ALU — Digital Electronics
+
+An academic digital design project implementing fundamental arithmetic and logical operations.
+
+**Exploring:** Digital Logic · Combinational Circuits · Logisim / Proteus
+
+### 🧠 Wearable Sensor-Based HAR — Research Exploration
+
+Exploring the possibilities of wearable sensors and machine learning for Human Activity Recognition.
+
+**Exploring:** ESP32 · Sensors · Data Acquisition · Machine Learning
+
+---
+
+## Currently Learning
+
+| Area            | Learning Focus                      |
+| --------------- | ----------------------------------- |
+| Web Development | JavaScript, Backend & APIs          |
+| Programming     | C, C++ & Python                     |
+| Database        | SQL & MongoDB                       |
+| Electronics     | Digital Logic & Circuit Design      |
+| Hardware        | Microcontrollers & Embedded Systems |
+| AI              | Machine Learning Fundamentals       |
+
+---
+
+## GitHub Statistics
+
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/> \</p>
+
+\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117)"/> \</p>
+
+---
+
+## Beyond the Code
+
+I'm interested in:
+
+- Engineering competitions and hackathons
+- Building socially useful technology
+- Hardware-software integration
+- Research and technical publications
+- Continuous learning and collaboration
+
+---
+
+## Connect With Me
+
+\<p align="left">
+\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>
+\</a>
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\</a>
+\</p>
+
+---
+
+\<p align="center">   \<i>"Build with curiosity. Learn through experimentation."\</i> \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164E63,100:0D1117\&height=100\&section=footer)"/> \</p>
