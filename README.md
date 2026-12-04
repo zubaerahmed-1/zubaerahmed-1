@@ -3,7 +3,7 @@
 
 # Hi 👋, I'm Zubaer Ahmed
 
-### CSE Student | Software Developer | Hardware & VLSI Enthusiast
+### ECE Student ,RUET | Software, Hardware & VLSI Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Development+Enthusiast;Digital+Electronics+Explorer;Interested+in+VLSI+Design;Exploring+Verilog+HDL;Building+and+Learning+Every+Day" />
 
