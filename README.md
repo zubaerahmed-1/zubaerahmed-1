@@ -1,156 +1,160 @@
-# Zubaer Ahmed
 
-### ECE Undergraduate @ RUET | Web Development & Hardware Enthusiast
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Web+Applications;Exploring+Electronics+%26+Hardware;Learning+AI+%26+Machine+Learning;Turning+Ideas+Into+Projects](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=18\&duration=3000\&pause=1000\&color=22D3EE\&center=true\&vCenter=true\&width=650\&lines=Building+Web+Applications;Exploring+Electronics+%26+Hardware;Learning+AI+%26+Machine+Learning;Turning+Ideas+Into+Projects)" />
-\</p>
+# Hi 👋, I'm Zubaer Ahmed
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Web%20%26%20Hardware-0E7490?style=flat-square](https://img.shields.io/badge/Focus-Web%20%26%20Hardware-0E7490?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/University-RUET-164E63?style=flat-square](https://img.shields.io/badge/University-RUET-164E63?style=flat-square)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Location-Bangladesh-164E63?style=flat-square](https://img.shields.io/badge/Location-Bangladesh-164E63?style=flat-square)"/>
-\</p>
+### CSE Student | Software Developer | Hardware & VLSI Enthusiast
 
----
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Development+Enthusiast;Digital+Electronics+Explorer;Interested+in+VLSI+Design;Exploring+Verilog+HDL;Building+and+Learning+Every+Day" />
 
-## About Me
+<img src="https://komarev.com/ghpvc/?username=zubaerahmed-1&label=Profile%20Views&color=0e75b6&style=flat" />
 
-I'm **Zubaer Ahmed**, an Electrical and Computer Engineering undergraduate at **Rajshahi University of Engineering & Technology (RUET)**.
-
-I'm interested in building things that connect software with the physical world. My current journey involves exploring web development, digital electronics, hardware-based projects, and the fundamentals of intelligent systems.
-
-I enjoy learning by building, experimenting with ideas, and understanding how things work behind the scenes.
-
-- 🎓 ECE Undergraduate — RUET
-- 💻 Exploring Web Development
-- ⚡ Interested in Digital Electronics & Hardware
-- 🔌 Exploring Embedded Systems and IoT
-- 🤖 Learning AI & Machine Learning
-- 🔬 Interested in Engineering Research and Innovation
+</div>
 
 ---
 
-## What I'm Exploring
+## 👨‍💻 About Me
 
-\<table> \<tr> \<td width="50%" valign="top">
+- 🎓 Computer Science & Engineering Student
+- 💻 Interested in Software Development and Engineering
+- 🔌 Passionate about Digital Electronics and Hardware Design
+- ⚡ Exploring VLSI Design and Semiconductor Technology
+- 🌱 Learning Verilog HDL and Digital System Design
+- 🧠 Interested in Problem Solving and Computer Architecture
+- 🚀 Always exploring new technologies and building projects
 
-### 💻 Software & Web
+---
 
-- HTML, CSS & JavaScript
-- Web Application Development
-- Node.js & Express.js
-- REST API Fundamentals
-- MongoDB
-- SQL & Database Management
-- Git & GitHub
+## 🔬 Areas of Interest
 
-\</td> \<td width="50%" valign="top">
+- Digital Electronics & Logic Design
+- Combinational Circuits
+- Sequential Circuits
+- Boolean Algebra & K-Map Optimization
+- VLSI Design
+- Semiconductor Technology
+- Verilog HDL
+- Finite State Machines
+- FPGA & Digital System Design
+- Computer Architecture
+- Data Structures and Algorithms
+- Software Engineering
 
-### ⚡ Hardware & Engineering
+---
+
+## 🛠️ Languages and Tools
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=cpp" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts" width="45"/>
+</p>
+
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=css" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="45"/>
+</p>
+
+### 🔧 Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=github" width="45"/>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode" width="45"/>
+</p>
+
+### ⚡ Hardware & Digital Design
 
 - Digital Logic Design
-- Combinational & Sequential Circuits
-- Registers & Counters
-- ALU Design
-- Logisim & Proteus
-- Microcontroller Fundamentals
-- ESP32 & Embedded Systems Exploration
-
-\</td> \</tr> \</table>
-
----
-
-## Tech Stack & Tools
-
-### Programming
-
-\<p> \<img src="[https://skillicons.dev/icons?i=c,cpp,python,js,html,css](https://skillicons.dev/icons?i=c,cpp,python,js,html,css)" /> \</p>
-
-### Web Development & Database
-
-\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,vscode](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,git,github,vscode)" /> \</p>
-
-### Engineering & Simulation
-
-\<p> \<img src="[https://img.shields.io/badge/Logisim-Digital%20Logic-blue?style=for-the-badge](https://img.shields.io/badge/Logisim-Digital%20Logic-blue?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Proteus-Circuit%20Simulation-164E63?style=for-the-badge](https://img.shields.io/badge/Proteus-Circuit%20Simulation-164E63?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Raylib-C%2B%2B%20Game%20Development-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Raylib-C%2B%2B%20Game%20Development-8A2BE2?style=for-the-badge)"/> \</p>
+- Combinational Circuit Design
+- Sequential Circuit Design
+- Boolean Algebra
+- Karnaugh Map (K-Map)
+- Verilog HDL
+- VLSI Fundamentals
+- Semiconductor Technology
+- FPGA Fundamentals
+- Computer Architecture
 
 ---
 
-## Featured Projects
+## 📊 GitHub Statistics
 
-### 🩸 BloodLink — Blood Donation Platform
+<div align="center">
 
-A web-based project focused on connecting blood donors with people in need.
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=zubaerahmed-1&show_icons=true&theme=tokyonight&hide_border=true" />
 
-**Exploring:** Web Development · Backend · Database · Team Collaboration
+<br/><br/>
 
-### 👾 Space Invaders — 2D Game
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zubaerahmed-1&layout=compact&theme=tokyonight&hide_border=true" />
 
-A C++ and Raylib-based game developed as a Data Structures and Algorithms project.
+<br/><br/>
 
-**Exploring:** C++ · OOP · Data Structures · Game Development
+<img width="95%" src="https://streak-stats.demolab.com?user=zubaerahmed-1&theme=tokyonight&hide_border=true" />
 
-### ⚡ 4-Bit ALU — Digital Electronics
-
-An academic digital design project implementing fundamental arithmetic and logical operations.
-
-**Exploring:** Digital Logic · Combinational Circuits · Logisim / Proteus
-
-### 🧠 Wearable Sensor-Based HAR — Research Exploration
-
-Exploring the possibilities of wearable sensors and machine learning for Human Activity Recognition.
-
-**Exploring:** ESP32 · Sensors · Data Acquisition · Machine Learning
+</div>
 
 ---
 
-## Currently Learning
+## 🐍 Contribution Activity
 
-| Area            | Learning Focus                      |
-| --------------- | ----------------------------------- |
-| Web Development | JavaScript, Backend & APIs          |
-| Programming     | C, C++ & Python                     |
-| Database        | SQL & MongoDB                       |
-| Electronics     | Digital Logic & Circuit Design      |
-| Hardware        | Microcontrollers & Embedded Systems |
-| AI              | Machine Learning Fundamentals       |
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/zubaerahmed-1/zubaerahmed-1/output/github-contribution-grid-snake-dark.svg)
+
+</div>
 
 ---
 
-## GitHub Statistics
+## 🤝 Connect With Me
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)"/> \</p>
+<div align="center">
 
-\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117](https://github-readme-streak-stats.demolab.com?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117)"/> \</p>
+<a href="https://github.com/zubaerahmed-1">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
----
-
-## Beyond the Code
-
-I'm interested in:
-
-- Engineering competitions and hackathons
-- Building socially useful technology
-- Hardware-software integration
-- Research and technical publications
-- Continuous learning and collaboration
+</div>
 
 ---
 
-## Connect With Me
+<div align="center">
 
-\<p align="left">
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)"/>
-\</a>
-\<a href="YOUR_LINKEDIN_URL">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
-\</p>
+### 💡 Code. Design. Build. Innovate.
 
----
+*Exploring the intersection of Software Engineering, Digital Electronics, and VLSI Design.*
 
-\<p align="center">   \<i>"Build with curiosity. Learn through experimentation."\</i> \</p>
+**Thanks for visiting my profile! ❤️**
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:164E63,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164E63,100:0D1117\&height=100\&section=footer)"/> \</p>
+</div>
